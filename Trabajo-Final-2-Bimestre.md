@@ -25,5 +25,4 @@ EL objetivo del juego en si es destruir las máximas piedras posibles antes de q
 ### CONCLUSIONES
 Se pudo demostrar que los objetivos planteados fueron cumplidos a su totalidad, también que no es muy complicado programar en esta herramienta. 
 
-### ANEXOS
 
